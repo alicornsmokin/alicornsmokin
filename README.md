@@ -42,11 +42,11 @@
   <p align="center">
   </p>
 
-        idm kisses, boops, cuddles or hiding.
+       ) ‧̀͡ ζ ྀ͜͝ı ⠀ ̎̿͞ㅤ ࣫࣫ ׅ .  idm kisses, boops, cuddles or hiding.
        Also, i only respond via whisper if u do not whis me I WILL ignore you.
        I can be quite shy around ppl I dont know
        but once u talk to me, i become a talking machine. 
-       i highly encourage you to talk to me if we share interests !
+       i highly encourage you to talk to me if we share interests  e ͜ ੭
   </table>
 
   <br>
@@ -57,15 +57,15 @@
       <td align="center">
 
   <p align="center">
-    <b>himㅤ(^ω^)</b>
+    <b>him ♡ㅤ(^ω^)</b>
   </p>
 
   <p align="center">
     
   </p>
 
-      hi little zeni i love u my dearest friend ok 
-      hes the wolvy to my deadpool ♡
+     ) ‧̀͡ ζ ྀ͜͝ı ⠀ ̎̿͞ㅤ ࣫࣫ ׅ .  Hi little zeni i love u my dearest friend ok!
+      hes the Meijiro to my Teio ♡ e ͜ ੭
   </table>
 
 </details>
