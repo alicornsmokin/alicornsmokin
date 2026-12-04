@@ -1,7 +1,7 @@
 <p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fleur+De+Leah&size=30&pause=1000&color=F7F7F7&width=435&lines=%22Please%2C+don't+forget...+;+From+the+bottom+of+my+heart...+;I+am+truly+in+love+with+the+hope+that+;+sleeps+inside+you.%22" alt="Typing SVG" /></a> 
   <p align="center">
 
-<p align="center"> <img src="Gold_Ship_(Main).png" width="300"> 
+<p align="center"> <img src="tumblr_9dae7893d28d50a21a48b622879862b0_c3b4e8b4_2048.png" width="350"> 
   <br>
 
 
