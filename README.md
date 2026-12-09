@@ -1,8 +1,5 @@
- <p align="center">
-   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fleur+De+Leah&pause=1000&width=435&lines=Heya%2C+I'm+Tokai+Teio!+;I'm+going+to+be+an+undefeated+Triple;+Crown+Umamusume%2C;+so+don't+let+me+out+of+your+sight!" alt="Typing SVG" /></a>
-  <p align="center">
 
-<p align="center"> <img src="tumblr_9dae7893d28d50a21a48b622879862b0_c3b4e8b4_2048.png" width="350"> 
+<p align="center"> <img src="tumblr_5e7469a7d9003d2dea6e6524a870164e_0c9e5b82_1280.png" width="350"> 
   <br>
 
 
